@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hey there! 👋  <br><br>I’m Sachi — a CS student who loves building things that live on the internet 🚀  <br><br>💡 What I enjoy:<br>- Creating UI with React  <br>- Turning ML ideas into real projects  <br><br>🛠 Tech Stack:<br>-📚 Always learning | 💻 Always building | ☕ Powered by coffee & Diet Coke<br>
+Hey there! 👋  <br><br>I’m Sachi — a CS student who loves building things that live on the internet 🚀  <br><br>💡 What I enjoy:<br>- Creating UI with React  <br>- Turning ML ideas into real projects  <br><br>📚 Always learning | 💻 Always building | ☕ Powered by coffee & Diet Coke<br>
 
 
 ## 🌐 Socials:
